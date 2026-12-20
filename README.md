@@ -1,4 +1,4 @@
-#PPG MSDS Tool
+## PPG MSDS Tool
 
 A command-line tool for downloading publicly available product documentation (safety data sheets) from PPG's public web endpoints.
 

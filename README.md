@@ -6,7 +6,7 @@ A command-line tool for downloading publicly available product documentation (sa
 
 * **No Affiliation:** This project is an independent, unofficial tool and is not affiliated with, endorsed by, or sponsored by PPG. All product names, trademarks, and brand names are the property of their respective owners.
 * 
-* **Third-Party Content:** This repository contains only the scraper source code—no downloaded documents or company files are included or redistributed here. All retrieved documents remain the copyright and property of PPG.
+* **Third-Party Content:** This repository contains only the scraper source code.No downloaded documents or company files are included or redistributed here. All retrieved documents remain the copyright and property of PPG.
 * 
 * **User Responsibility:** This tool is provided for educational, research, and personal reference purposes. By using this software, you agree that you are solely responsible for reviewing and complying with PPG's Terms of Service, `robots.txt` policies, rate limits, and applicable copyright laws in your jurisdiction.
 * **Provided "As Is":** As stated in the `LICENSE` file, this software is provided "as is", without warranty of any kind. The author assumes no liability for how the software is used or for any changes to the target website that may break functionality.
